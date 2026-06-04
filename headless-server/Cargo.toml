@@ -1,0 +1,34 @@
+[package]
+name = "sam-image-server"
+version = "3.0.0"
+description = "Lvimage 3.0 Headless WebUI Server"
+authors = ["Samuel"]
+edition = "2024"
+
+[[bin]]
+name = "sam-image-server"
+path = "src/main.rs"
+
+[lib]
+name = "sam_image_server"
+crate-type = ["rlib"]
+path = "src/lib.rs"
+
+[dependencies]
+anyhow = "1"
+axum = "0.7"
+base64 = "0.22"
+chrono = { version = "0.4", features = ["serde"] }
+hmac = "0.12"
+reqwest = { version = "0.12", default-features = false, features = ["json", "multipart", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+thiserror = "2"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "time"] }
+tower-http = { version = "0.6", features = ["cors", "trace", "fs"] }
+tower = "0.5"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+urlencoding = "2"
