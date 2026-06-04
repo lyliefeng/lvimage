@@ -5,13 +5,13 @@
   "type": "module",
   "packageManager": "npm@11.12.1",
   "description": "Lvimage - Local AI image studio (Adaptive runtime: Tauri Desktop / Web Server / Web Static)",
-  "homepage": "https://github.com/lvimage/lvimage",
+  "homepage": "https://github.com/lyliefeng/lvimage",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/lvimage/lvimage.git"
+    "url": "git+https://github.com/lyliefeng/lvimage.git"
   },
   "bugs": {
-    "url": "https://github.com/lvimage/lvimage/issues"
+    "url": "https://github.com/lyliefeng/lvimage/issues"
   },
   "scripts": {
     "dev": "vite --host 127.0.0.1 --port 3030",
